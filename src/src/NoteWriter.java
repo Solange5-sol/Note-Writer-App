@@ -41,7 +41,7 @@ public class NoteWriter {
         String note = scanner.nextLine();
         String timestamp = LocalDateTime.now().format(formatter);
         try {
-            FileWriter file = new FileWriter(filePath, true); // append mode
+            FileWriter file = new FileWriter(filePath, true); 
             BufferedWriter buffer = new BufferedWriter(file);
             buffer.write(timestamp);
             buffer.newLine();
